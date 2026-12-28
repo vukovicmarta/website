@@ -229,3 +229,5 @@ html body .cand li{
 html body .entry{font-size:.85rem;line-height:1.7;}
 html body .small,html body .photo-credit{font-size:.75rem;}
 
+
+html body .entry{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:.95rem;}
