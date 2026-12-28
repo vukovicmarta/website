@@ -214,3 +214,18 @@ html body a,html body button,html body .btn,html body .entry,html body .chip,htm
 }
 
 
+/* ===== Mono body text ===== */
+html body,
+html body p,
+html body li,
+html body .entry,
+html body .hero-text p,
+html body .cand li{
+  font-family:'IBM Plex Mono',Menlo,ui-monospace,Consolas,monospace;
+  font-size:.92rem;
+  line-height:1.75;
+  letter-spacing:-.01em;
+}
+html body .entry{font-size:.85rem;line-height:1.7;}
+html body .small,html body .photo-credit{font-size:.75rem;}
+
